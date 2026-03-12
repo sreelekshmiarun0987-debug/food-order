@@ -1,0 +1,37 @@
+<h2>Select Food Category</h2>
+
+<select [(ngModel)]="selectedCategory" (change)="onCategoryChange()">
+
+<option value="">Select Category</option>
+
+<option value="veg">Veg</option>
+
+<option value="nonveg">Non Veg</option>
+
+</select>
+
+<br><br>
+
+<div *ngIf="foodOptions.length">
+
+<h3>Select Food Items</h3>
+
+<div *ngFor="let food of foodOptions">
+
+<label>
+
+<input type="checkbox" (change)="toggleFood(food,$event)">
+
+{{food}}
+
+</label>
+
+</div>
+
+</div>
+
+<br>
+
+<button (click)="addToCart()">Add To Cart</button>
+
+<button (click)="viewCart()">View Cart</button>

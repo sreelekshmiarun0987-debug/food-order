@@ -1,0 +1,14 @@
+/* You can add global styles to this file, and also import other style files */
+button{
+padding:8px 15px;
+margin:5px;
+background-color:#2c7be5;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background-color:#1a5dc9;
+}
